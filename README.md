@@ -149,4 +149,4 @@ The domain is managed in the Vercel dashboard, under the project's **Domains** t
 ## Credits and notes
 
 - Photos belong to their owners. Only use photos you have permission to publish.
-- &copy; 2026 Puaan Eco Tours. All rights reserved.
+- &copy; 2027 Puaan Eco Tours. All rights reserved.
